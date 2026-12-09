@@ -264,7 +264,7 @@ public class AdGroupServiceSelector {
   }
 
   /**
-   * &lt;div lang&#x3D;\&quot;ja\&quot;&gt;検索条件：ラベルIDです。&lt;br&gt; ※labelIdsを指定した場合は、取得結果にcontainsLabelの情報が付与されます。&lt;/div&gt; &lt;div lang&#x3D;\&quot;en\&quot;&gt;Search condition: Label ID.&lt;br&gt; *When specified labelIds, containsLabel information is added to the result.&lt;/div&gt; 
+   * &lt;div lang&#x3D;\&quot;ja\&quot;&gt;検索条件：ラベルIDです。&lt;br&gt; ※labelIdsを指定した場合は、取得結果にlabelsの情報が含まれます。&lt;/div&gt; &lt;div lang&#x3D;\&quot;en\&quot;&gt;Search condition: Label ID.&lt;br&gt; *When labelIds is specified, the response includes labels information.&lt;/div&gt;
    * @return labelIds
    */
   @jakarta.annotation.Nullable
